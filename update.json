@@ -1,0 +1,13 @@
+{
+  "version": "2026.05.07.1",
+  "build_id": "STANDARD",
+  "public_key_id": "1B6E226BCEF69A76",
+  "package_type": "zip",
+  "download_url": "https://github.com/melihberbr/vex/releases/latest/download/VEXMCRO_patch_2026.05.07.1.zip",
+  "sha256": "7197ac0c7de0df5f1a3f1006e477e85eb1153fa30e8cd8b655a08fac872a58b2",
+  "published_at": "2026-05-06T23:01:21Z",
+  "notes": "Ilk otomatik guncelleme kanali melihberbr/vex icin hazirlandi.",
+  "source_name": "VΞX MCRO.exe",
+  "patch_name": "VEXMCRO_patch_2026.05.07.1.zip",
+  "manifest_signature": "Z3-58-dIF6jnXQ1TyPosainc3PxNkTNfxEJlrlZH9GxxEIlWwHHsx1tJyRGPMcy_bKhg1Xtj2g8X8BtUMgdIAA"
+}
